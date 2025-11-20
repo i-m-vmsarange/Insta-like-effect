@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+body{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color: black; 
+ 
+}
+.card{
+    width: 350px;
+    height: 400px;
+    background-color: beige;
+    position: relative;
+    padding: 10px 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.img-div{
+    top: -10%;
+    width: 80%;
+    height: 80%;
+    position: relative;
+    overflow: hidden;
+}
+img{
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border-radius: 10px;
+  
+}
+
+h2{
+    position: absolute;
+    font-size: 20px;
+    font-family: "arial";
+    text-align: center;
+    color: orangered;
+    margin-bottom: 15px;
+    bottom: 35px;
+}
+img:hover{
+    cursor: pointer;
+}
+#heart{
+    color: 
+    transparent;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%) scale(0) rotate(-90deg);
+    font-size: 70px;
+    opacity: 0;
+  background: #833AB4;
+background: linear-gradient(90deg, rgba(131, 58, 180, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(252, 176, 69, 1) 100%);
+background-clip: text;
+transition: all cubic-bezier(.65,.1,.77,1.44) 0.4s;
+}
